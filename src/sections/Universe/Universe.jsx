@@ -1,5 +1,6 @@
 import VideoButton from "@/components/VideoButton/VideoButton";
 import shared from "@/sections/sections.module.css";
+import styles from "../Classes/Classes.module.css"; // Reuse the same layout as Classes
 
 export default function Universe() {
   return (
@@ -7,7 +8,13 @@ export default function Universe() {
       <div className={`${shared.content} ${shared.alignRight}`}>
         <div className={shared.column}>
           <p className={shared.eyebrow}>The universe</p>
-          <h2 className={shared.title}>Some storms are alive</h2>
+          <h2 className={`${shared.title} ${shared.titleLight} ${styles.title}`}>
+            SOME 
+            <span className={shared.accent}> STORMS</span>
+            <br />
+            ARE
+            <span className={shared.accent}> ALIVE</span>
+            </h2>
           <p className={shared.subtitle}>
             Deep within the Gas Realm lives Cloud Ogre, a creature that carries
             a living storm named Jejar. The storm grows and changes alongside

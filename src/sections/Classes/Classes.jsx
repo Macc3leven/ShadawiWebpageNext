@@ -115,7 +115,9 @@ export default function Classes() {
           <h2 className={`${shared.title} ${shared.titleLight} ${styles.title}`}>
             8 CLASSES.
             <br />
-            <span className={shared.accent}>DISTINCT POWERS.</span>
+            DISTINCT
+            <br />
+            <span className={shared.accent}>POWERS.</span>
           </h2>
 
           <p className={`${shared.subtitle} ${styles.subtitle}`}>
@@ -125,11 +127,8 @@ export default function Classes() {
           </p>
 
           <div className={styles.actions}>
-            <Button href="/shop/specimen-mint" variant="primary">
-              Acquire a Specimen
-            </Button>
-            <Button href="/shop/specimen-mint#how-it-works" variant="link">
-              How Minting Works
+            <Button href="/universe/classes" variant="primary">
+              Specimen Docs
             </Button>
           </div>
         </div>

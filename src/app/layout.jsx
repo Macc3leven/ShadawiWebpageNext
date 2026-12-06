@@ -17,7 +17,9 @@
 import "@/styles/globals.css";
 import { Exo_2 } from "next/font/google";
 import Navbar from "@/components/Navbar/Navbar";
-import AuthProvider from "@/providers/AuthProvider";
+import AuthProvider from "@/providers/AuthProvider";import Script from "next/script";
+
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 // WalletProvider is NOT loaded here on purpose — the wallet libraries are huge.
 // Pages that need a wallet wrap themselves in it (see app/shop/specimen-mint/layout.jsx).
 
@@ -39,6 +41,22 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={exo.variable}>
       <body>
+        {GA_ID && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
+              strategy="afterInteractive"
+            />
+            <Script id="ga-init" strategy="afterInteractive">
+              {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', '${GA_ID}');
+        `}
+            </Script>
+          </>
+        )}
         <AuthProvider>
           <Navbar />
           {children}

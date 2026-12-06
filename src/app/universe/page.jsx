@@ -47,6 +47,26 @@ const CARDS = [
     ),
   },
   {
+    id: "classes",
+    title: "The Classes",
+    description: "Eight classes of Specimen, each with its own nature, anatomy, and combat affinity.",
+    accentColor: "#e8c36a",
+    href: "/universe/classes",
+    icon: (
+      <svg viewBox="0 0 42 42" fill="none" stroke="currentColor" strokeWidth="1.4" width="42" height="42">
+        <circle cx="21" cy="21" r="16" />
+        <circle cx="21" cy="5" r="2" fill="currentColor" strokeWidth="0" opacity="0.7" />
+        <circle cx="32.3" cy="9.7" r="2" fill="currentColor" strokeWidth="0" opacity="0.7" />
+        <circle cx="37" cy="21" r="2" fill="currentColor" strokeWidth="0" opacity="0.7" />
+        <circle cx="32.3" cy="32.3" r="2" fill="currentColor" strokeWidth="0" opacity="0.7" />
+        <circle cx="21" cy="37" r="2" fill="currentColor" strokeWidth="0" opacity="0.7" />
+        <circle cx="9.7" cy="32.3" r="2" fill="currentColor" strokeWidth="0" opacity="0.7" />
+        <circle cx="5" cy="21" r="2" fill="currentColor" strokeWidth="0" opacity="0.7" />
+        <circle cx="9.7" cy="9.7" r="2" fill="currentColor" strokeWidth="0" opacity="0.7" />
+      </svg>
+    ),
+  },
+  {
     id: "ancient-powers",
     title: "Ancient Powers",
     description: "Forces older than time, slumbering beyond mortal comprehension.",

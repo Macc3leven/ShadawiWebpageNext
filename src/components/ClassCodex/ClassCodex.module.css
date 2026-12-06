@@ -1,0 +1,350 @@
+/* The Classes codex. Banner, breadcrumb and reading column come from
+   UniverseArticle.module.css; this file adds the per-class accent colour
+   (--accent, set on the root), the affinity card, the table and the pager. */
+
+.codex {
+    --accent: #7c5fe6;
+}
+
+.zone {
+    border-top-color: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+/* Page change: the banner and text fade in */
+.fade {
+    animation: codexFade 0.45s ease both;
+}
+
+@keyframes codexFade {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: none; }
+}
+
+/* Banner without artwork yet */
+.fallback {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        radial-gradient(ellipse at 50% 55%, color-mix(in srgb, var(--accent) 38%, transparent), transparent 65%),
+        linear-gradient(180deg, rgba(5, 3, 14, 0.2), rgba(5, 3, 14, 0.9));
+}
+
+.fallbackEmblem {
+    height: 62%;
+    width: auto;
+    max-width: 70%;
+    object-fit: contain;
+    opacity: 0.9;
+    filter: drop-shadow(0 0 30px color-mix(in srgb, var(--accent) 60%, transparent));
+}
+
+/* ── Heading ── */
+.eyebrow {
+    margin: 0 0 12px;
+    font-size: 0.68rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.title {
+    /* keep the base title look, just no extra bottom gap before the rule */
+    margin-bottom: 16px;
+}
+
+.rule {
+    width: 40px;
+    height: 1px;
+    background: var(--accent);
+    opacity: 0.7;
+    margin-bottom: 32px;
+}
+
+/* ── Affinity card ── */
+.affinity {
+    margin-top: 36px;
+    padding: 20px 22px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-left: 2px solid var(--accent);
+    border-radius: 10px;
+    background: linear-gradient(120deg, color-mix(in srgb, var(--accent) 10%, transparent), rgba(255, 255, 255, 0.02));
+}
+
+.affinityHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.affinityLabel {
+    font-size: 0.68rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.badge {
+    font-size: 0.6rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid;
+    white-space: nowrap;
+}
+
+.badgeOk {
+    color: #7ddc9b;
+    border-color: rgba(125, 220, 155, 0.4);
+    background: rgba(125, 220, 155, 0.08);
+}
+
+.badgeProposed {
+    color: #e8c36a;
+    border-color: rgba(232, 195, 106, 0.4);
+    background: rgba(232, 195, 106, 0.08);
+}
+
+.affinityMain {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.affinityEmblem {
+    width: 64px;
+    height: auto;
+    filter: drop-shadow(0 0 14px color-mix(in srgb, var(--accent) 55%, transparent));
+}
+
+.glyphs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+}
+
+.glyph {
+    width: 30px;
+    height: 30px;
+    opacity: 0.9;
+}
+
+.percent {
+    font-size: clamp(2.4rem, 7vw, 3.4rem);
+    font-weight: bold;
+    line-height: 1;
+    letter-spacing: 1px;
+    color: var(--accent);
+}
+
+.facts {
+    display: flex;
+    gap: 28px;
+    margin: 0 0 0 auto;
+}
+
+.facts dt {
+    font-size: 0.6rem;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.4);
+    margin-bottom: 4px;
+}
+
+.facts dd {
+    margin: 0;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.note {
+    margin: 18px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    font-size: 0.82rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* ── Table ── */
+.tableWrap {
+    margin-top: 40px;
+}
+
+.tableTitle {
+    margin: 0 0 12px;
+    font-size: 0.68rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.table th {
+    text-align: left;
+    font-weight: normal;
+    font-size: 0.6rem;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.35);
+    padding: 0 10px 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.table td {
+    padding: 9px 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.table tr.current {
+    background: color-mix(in srgb, var(--row) 12%, transparent);
+    color: #fff;
+}
+
+.table tr.current td:first-child {
+    box-shadow: inset 2px 0 0 var(--row);
+}
+
+.num {
+    text-align: right !important;
+    font-variant-numeric: tabular-nums;
+}
+
+.dot {
+    opacity: 0.4;
+}
+
+.rowBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    background: none;
+    border: 0;
+    font: inherit;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: inherit;
+    cursor: pointer;
+}
+
+.rowBtn:hover { color: #fff; }
+
+.rowBtn:focus-visible {
+    outline: 2px solid var(--row);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.rowEmblem {
+    width: 26px;
+    height: auto;
+}
+
+.statusCol {
+    white-space: nowrap;
+}
+
+.statusDot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.dotOk { background: #7ddc9b; }
+.dotProposed { background: #e8c36a; }
+
+/* ── Pager ── */
+.pager {
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.pageBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 38px;
+    height: 38px;
+    padding: 0 14px;
+    background: none;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 6px;
+    color: rgba(255, 255, 255, 0.55);
+    font: inherit;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.pageBtn > span[aria-hidden] {
+    font-size: 1.2rem;
+    letter-spacing: 0;
+    line-height: 1;
+}
+
+.pageBtn:hover:not(:disabled) {
+    border-color: var(--accent);
+    color: #fff;
+}
+
+.pageBtn:disabled {
+    opacity: 0.25;
+    cursor: not-allowed;
+}
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+    .affinity { padding: 16px 16px 14px; }
+
+    .affinityMain { gap: 16px; }
+
+    .facts {
+        margin-left: 0;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .table th,
+    .table td { padding-left: 6px; padding-right: 6px; }
+
+    /* keep the table readable on narrow screens: colour dot only */
+    .statusCol { font-size: 0; }
+
+    .rowEmblem { width: 22px; }
+
+    .pageBtnLabel { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fade { animation: none; }
+}
