@@ -11,23 +11,31 @@ const LINKS = [
     href: "/games/shadawi-striker",
     image: "/images/specimen-temp/domigra.png",
   },
-  {
-    title: "Specimen Minter",
-    description: "Build your collection.",
-    href: "/shop/specimen-mint",
-    image: "/images/specimen-temp/mightybird.png",
-  },
+  // {
+  //   title: "Specimen Minter",
+  //   description: "Build your collection.",
+  //   href: "/shop/specimen-mint",
+  //   image: "/images/specimen-temp/mightybird.png",
+  // },
 ];
 
 export default function Games() {
   return (
     <section className={shared.section}>
-      <div className={`${shared.content} ${shared.alignRight}`}>
+      <div className={shared.content}>
         <div className={shared.column}>
-          <h2 className={shared.title}>Play, battle, and build your place</h2>
+          <p className={shared.eyebrow}>What&apos;s Coming Next</p>
+          <h2 className={shared.title}>
+            Your
+            <br />
+            <span className={shared.titleLight}>strategy</span>
+            <br />
+            will be tested
+          </h2>
           <p className={shared.subtitle}>
-            Take your specimens into battle, build your collection and make your
-            name known among the mages of Shadawi.
+            In Shadawi Striker, mages and their Specimens will compete in
+            real-time battles. Choose your abilities carefully, anticipate your
+            opponent's next move and exploit weaknesses in their fighting style.
           </p>
 
           <ul className={styles.list}>
@@ -43,7 +51,9 @@ export default function Games() {
                     <span className={styles.rowTitle}>{item.title}</span>
                     <span className={styles.rowDesc}>{item.description}</span>
                   </span>
-                  <span className={styles.arrow} aria-hidden="true">→</span>
+                  <span className={styles.arrow} aria-hidden="true">
+                    →
+                  </span>
                 </Link>
               </li>
             ))}

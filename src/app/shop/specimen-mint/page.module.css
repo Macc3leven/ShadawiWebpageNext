@@ -8,7 +8,7 @@
   padding: calc(var(--navHeight) + 40px) clamp(20px, 5vw, 72px) 56px;
   background:
     linear-gradient(rgba(10, 14, 20, 0.45), rgba(10, 14, 20, 0.8)),
-    url("/images/frames/0001.png") center top / cover fixed;
+    url("/images/frames/0001.webp") center top / cover fixed;
   color: #fff;
   font-family: var(--font-main);
 }

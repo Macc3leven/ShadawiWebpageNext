@@ -1,0 +1,86 @@
+/* src/sections/Showcase/SpecimenShowcase.module.css
+   Two columns: gallery on the left, copy on the right.
+   --------------------------------------------------------------- */
+
+.inner {
+  width: 100%;
+  max-width: var(--homeMax);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(32px, 6vw, 120px);
+}
+
+/* Copy is first in the markup; place it in the right-hand column,
+   pushed to the outer edge like the other right-hand sections */
+.copy {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: end;
+  width: 100%;
+  min-width: 0;
+  max-width: 620px;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+}
+
+.gallery {
+  grid-column: 1;
+  grid-row: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.card {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #222b35;
+  color: #fff;
+}
+
+.image {
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+.name {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 24px 12px 12px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  /* Back to source order: copy on top, gallery below */
+  .copy,
+  .gallery {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .copy {
+    max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .image {
+    transition: none;
+  }
+}

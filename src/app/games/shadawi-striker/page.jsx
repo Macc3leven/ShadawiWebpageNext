@@ -9,9 +9,9 @@ export const metadata = {
 
 // Placeholder art — swap these paths for real Striker screenshots/renders.
 const IMAGES = {
-  hero: "/images/frames/0001.png",
-  battle: "/images/frames/0060.png",
-  launch: "/images/frames/0096.png",
+  hero: "/images/frames/0001.webp",
+  battle: "/images/frames/0060.webp",
+  launch: "/images/frames/0096.webp",
   acquisition: "/images/specimen-temp/domigra.png",
   team: "/images/specimen-temp/mightybird.png",
   moshpit: "/images/specimen-temp/cloudogre.png",

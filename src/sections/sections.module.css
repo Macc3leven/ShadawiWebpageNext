@@ -24,7 +24,7 @@
 
 .content {
     width: 100%;
-    max-width: var(--sectionMax);
+    max-width: var(--homeMax);
     margin: 0 auto;
     display: flex;
     flex-direction: column;

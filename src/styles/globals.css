@@ -33,6 +33,7 @@
     --font-main: var(--font-exo), 'Segoe UI', sans-serif;
     --coral: #f2584e;
     --sectionMax: 1320px;
+    --homeMax: 1600px; /* wider cap for the home page sections */
     --navHeight: 72px;
 }
 

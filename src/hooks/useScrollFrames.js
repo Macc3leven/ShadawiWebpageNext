@@ -44,9 +44,9 @@ import { useEffect, useRef } from "react";
 // Default config — callers can override any of these.
 const DEFAULTS = {
   framePath: "/images/frames/",
-  frameName: (index) => `${index.toString().padStart(4, "0")}.png`,
-  totalFrames: 96,
-  preloadBatch: 32,
+  frameName: (index) => `${index.toString().padStart(4, "0")}.webp`,
+  totalFrames: 99,
+  preloadBatch: 10,
   smartBuffer: 8,
   fixedWidth: 1920,
   fixedHeight: 1080,

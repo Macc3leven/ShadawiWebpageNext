@@ -28,31 +28,36 @@ export default function Connect() {
   return (
     <section className={styles.footer}>
       <div className={styles.fourthContent}>
-        <h2 className={`${shared.title} ${styles.footerTitle}`}>
-          CONNECT<br />ACROSS THE<br />REALMS
-        </h2>
-        <p className={shared.subtitle}>
-          FOLLOW US ON OUR SOCIAL MEDIA — EMAIL AUTHENTICATION
-          <br />
-          REQUIRED FOR DISCORD.
-        </p>
+        {/* Text sits on the right to alternate with Games above (see page.jsx) */}
+        <div className={styles.content}>
+          <div className={styles.column}>
+            <h2 className={`${shared.title} ${styles.footerTitle}`}>
+              CONNECT<br />ACROSS THE<br />REALMS
+            </h2>
+            <p className={shared.subtitle}>
+              FOLLOW US ON OUR SOCIAL MEDIA — EMAIL AUTHENTICATION
+              <br />
+              REQUIRED FOR DISCORD.
+            </p>
 
-        <div className={styles.socialIcons}>
-          {SOCIAL_LINKS.map((link) => (
-            <a
-              key={link.alt}
-              href={link.href}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={link.icon} alt={link.alt} />
-            </a>
-          ))}
-        </div>
+            <div className={styles.socialIcons}>
+              {SOCIAL_LINKS.map((link) => (
+                <a
+                  key={link.alt}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={link.icon} alt={link.alt} />
+                </a>
+              ))}
+            </div>
 
-        <div className={styles.support}>
-          <SupportButton />
+            <div className={styles.support}>
+              <SupportButton />
+            </div>
+          </div>
         </div>
 
         <div className={styles.termsContainer}>

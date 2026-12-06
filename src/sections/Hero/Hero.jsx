@@ -16,35 +16,36 @@ export default function Hero() {
           <p className={shared.eyebrow}>A living sci-fi fantasy universe</p>
 
           <h1 className={`${shared.title} ${shared.titleLight}`}>
-            Join the
+            COLLECT SPECIMENS
             <br />
-            Galactic
+            BUILD YOUR
             <br />
-            <span className={shared.accent}>Battle</span>
+            <span className={shared.accent}>LEGACY</span>
           </h1>
 
           <p className={shared.subtitle}>
-            One Mage account connects you across all Shadawi titles. 
-          </p>
-          <p className={shared.subtitle}>
-            Create your Mage profile and connect with mages around the world.
-            Manage your specimens, earn rewards and badges, and climb the global
-            owner rankings as you level up.
+            Enter a universe of extraordinary creatures, unique abilities, and
+            strategic battles. Explore Specimens in interactive 3D, build your
+            collection, and prepare to compete in Shadawi Striker.
           </p>
 
           <div className={shared.actions}>
-            <Button href="/signup" variant="primary">
-              Create your Mage
+            <Button href="/specimen" variant="primary">
+              Explore Specimens
             </Button>
-            <Button href="#specimens" variant="link">
-              Learn more
+            <Button href="/signup" variant="link">
+              Create Free Mage
             </Button>
           </div>
 
           <div className={styles.stats}>
             {STATS.map((stat) => (
               <div key={stat.label} className={styles.stat}>
-                <span className={`${styles.value} ${stat.symbol ? styles.symbol : ""}`}>{stat.value}</span>
+                <span
+                  className={`${styles.value} ${stat.symbol ? styles.symbol : ""}`}
+                >
+                  {stat.value}
+                </span>
                 <span className={styles.label}>{stat.label}</span>
               </div>
             ))}
